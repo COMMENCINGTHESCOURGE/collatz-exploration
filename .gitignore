@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+collatz_output.json
+.pytest_cache/
