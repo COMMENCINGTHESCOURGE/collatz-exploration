@@ -1,0 +1,12 @@
+{
+  "id": "commencethescourge/collatz-hot-corridor-sieve",
+  "title": "Collatz Hot Corridor Sieve",
+  "code_file": "collatz_sieve.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": []
+}

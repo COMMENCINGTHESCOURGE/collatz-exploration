@@ -1,0 +1,9 @@
+.github/
+.DS_Store
+__pycache__/
+*.pyc
+collatz_output.json
+.pytest_cache/
+.ipynb_checkpoints/
+*.db
+*.jsonl
